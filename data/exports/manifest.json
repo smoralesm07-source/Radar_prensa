@@ -1,27 +1,27 @@
 {
   "producer_id": "radar_prensa",
   "version": "0.4.1",
-  "generated_at": "2026-12-06T17:57:29.535905Z",
+  "generated_at": "2026-12-07T00:19:56.711165Z",
   "input": "https://raw.githubusercontent.com/smoralesm07-source/Monitor/monitor-state/datos.json",
   "counts": {
-    "documents": 279,
-    "events": 279,
-    "evidence": 279,
-    "entities": 2159,
+    "documents": 280,
+    "events": 280,
+    "evidence": 280,
+    "entities": 2161,
     "territories": 76,
-    "entity_mentions": 4304,
-    "event_entities": 4304,
+    "entity_mentions": 4315,
+    "event_entities": 4315,
     "event_territories": 472,
     "relationships": 240,
     "sectors": 8,
     "temporal_assertions": 119,
-    "identity_resolutions": 675,
-    "entity_activity": 2159,
+    "identity_resolutions": 676,
+    "entity_activity": 2161,
     "phenomenon_windows": 36,
     "territorial_windows": 331,
     "event_clusters": 151,
-    "signals": 509,
-    "longitudinal_signals": 161
+    "signals": 512,
+    "longitudinal_signals": 163
   },
   "quality": {
     "geography_catalog": {
@@ -30,14 +30,14 @@
       "communes": 346
     },
     "events_with_territory": 168,
-    "territorial_coverage_pct": 60.22,
+    "territorial_coverage_pct": 60.0,
     "events_with_occurrence_time": 119,
-    "occurrence_time_coverage_pct": 42.65,
+    "occurrence_time_coverage_pct": 42.5,
     "temporal_precision": {
       "EXACT": 20,
       "INFERRED_DAY": 20,
       "MONTH": 26,
-      "UNKNOWN": 160,
+      "UNKNOWN": 161,
       "YEAR": 15,
       "YEAR_RANGE": 38
     },
@@ -54,15 +54,15 @@
         "baseline_observed_days": 23,
         "baseline_quality": "PARTIAL"
       },
-      "entity_activity_profiles": 2159,
-      "recurrent_entities": 156,
+      "entity_activity_profiles": 2161,
+      "recurrent_entities": 157,
       "phenomenon_windows": 36,
       "territorial_windows": 331,
       "event_clusters": 151,
-      "longitudinal_signal_count": 161,
+      "longitudinal_signal_count": 163,
       "longitudinal_signal_types": {
-        "CROSS_SOURCE_EVENT_CLUSTER": 81,
-        "ENTITY_RECURRENCE": 51,
+        "CROSS_SOURCE_EVENT_CLUSTER": 82,
+        "ENTITY_RECURRENCE": 52,
         "PHENOMENON_MOMENTUM": 2,
         "TERRITORIAL_MOMENTUM": 27
       }
@@ -74,12 +74,12 @@
       "reference_release_tag": "fusion-v1",
       "reference_asset_digest": "sha256:af79374bebe39e2fd68476ca2b3d9a15b9d39e59671744b95e685c664db01308",
       "global_entity_key_policy": "ENT-RUT-{RUT_CANONICO_CON_GUION}",
-      "attempted": 675,
-      "resolved": 29,
+      "attempted": 676,
+      "resolved": 28,
       "ambiguous": 9,
-      "no_match": 637,
+      "no_match": 639,
       "invalid_existing_rut_rejected": 0,
-      "rut_exact_entities_after": 29,
+      "rut_exact_entities_after": 28,
       "guardrail": "IDENTITY_ENRICHMENT_REQUIRES_UNIQUE_OFFICIAL_NAME_MATCH_AND_VALID_RUT"
     }
   },
@@ -90,12 +90,12 @@
     "reference_release_tag": "fusion-v1",
     "reference_asset_digest": "sha256:af79374bebe39e2fd68476ca2b3d9a15b9d39e59671744b95e685c664db01308",
     "global_entity_key_policy": "ENT-RUT-{RUT_CANONICO_CON_GUION}",
-    "attempted": 675,
-    "resolved": 29,
+    "attempted": 676,
+    "resolved": 28,
     "ambiguous": 9,
-    "no_match": 637,
+    "no_match": 639,
     "invalid_existing_rut_rejected": 0,
-    "rut_exact_entities_after": 29,
+    "rut_exact_entities_after": 28,
     "guardrail": "IDENTITY_ENRICHMENT_REQUIRES_UNIQUE_OFFICIAL_NAME_MATCH_AND_VALID_RUT"
   },
   "analysis": {

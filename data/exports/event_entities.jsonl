@@ -520,6 +520,7 @@
 {"entity_id": "entity:press:c55a49d3a7b0c70ef8e2ef4a", "event_id": "event:press:1da85c0b9f35b9e20c3f075d", "evidence_id": "evidence:press:631949bf5fd08e6f2eff8814"}
 {"entity_id": "entity:press:e067e8beb3a29632e1a9c1a0", "event_id": "event:press:1da85c0b9f35b9e20c3f075d", "evidence_id": "evidence:press:631949bf5fd08e6f2eff8814"}
 {"entity_id": "entity:press:ed1ea5e21ad6477d9d706ae9", "event_id": "event:press:1da85c0b9f35b9e20c3f075d", "evidence_id": "evidence:press:631949bf5fd08e6f2eff8814"}
+{"entity_id": "entity:press:101bc88ad3114545b41175a2", "event_id": "event:press:1fa9b9bd5e8ab83544152523", "evidence_id": "evidence:press:859ff2def87f06c124a1dd65"}
 {"entity_id": "entity:press:340fc5fc65ab7c56a86f9c06", "event_id": "event:press:1fa9b9bd5e8ab83544152523", "evidence_id": "evidence:press:859ff2def87f06c124a1dd65"}
 {"entity_id": "entity:press:34dbeae8960e8a460728303c", "event_id": "event:press:1fa9b9bd5e8ab83544152523", "evidence_id": "evidence:press:859ff2def87f06c124a1dd65"}
 {"entity_id": "entity:press:4da4cb86879a28926adc7f3d", "event_id": "event:press:1fa9b9bd5e8ab83544152523", "evidence_id": "evidence:press:859ff2def87f06c124a1dd65"}
@@ -708,6 +709,7 @@
 {"entity_id": "entity:press:f9df1bc867547c5ca86d7767", "event_id": "event:press:28b7273e2f256d99f11c5be7", "evidence_id": "evidence:press:013c39e1511532820f3a5d7f"}
 {"entity_id": "entity:press:fa27e700926b5bbbae03c44c", "event_id": "event:press:28b7273e2f256d99f11c5be7", "evidence_id": "evidence:press:013c39e1511532820f3a5d7f"}
 {"entity_id": "ENT-RUT-60304025-2", "event_id": "event:press:2a45401ab80a624d04104176", "evidence_id": "evidence:press:daeacc73082b8c7598a3b6fa"}
+{"entity_id": "entity:press:101bc88ad3114545b41175a2", "event_id": "event:press:2a45401ab80a624d04104176", "evidence_id": "evidence:press:daeacc73082b8c7598a3b6fa"}
 {"entity_id": "entity:press:11526cf137da51798524d622", "event_id": "event:press:2a45401ab80a624d04104176", "evidence_id": "evidence:press:daeacc73082b8c7598a3b6fa"}
 {"entity_id": "entity:press:309fc201a5fe3d849ecc657c", "event_id": "event:press:2a45401ab80a624d04104176", "evidence_id": "evidence:press:daeacc73082b8c7598a3b6fa"}
 {"entity_id": "entity:press:3987207fb85e2a3225cff80c", "event_id": "event:press:2a45401ab80a624d04104176", "evidence_id": "evidence:press:daeacc73082b8c7598a3b6fa"}
@@ -895,6 +897,7 @@
 {"entity_id": "entity:press:69e753b047cc138ae4cce28d", "event_id": "event:press:309c5ad79ae8618e722597e2", "evidence_id": "evidence:press:82fdb32376a92c1a6df81527"}
 {"entity_id": "entity:press:72e20b5c784b7770b6454911", "event_id": "event:press:309c5ad79ae8618e722597e2", "evidence_id": "evidence:press:82fdb32376a92c1a6df81527"}
 {"entity_id": "entity:press:e6e4d78eb697366d2922feb7", "event_id": "event:press:309c5ad79ae8618e722597e2", "evidence_id": "evidence:press:82fdb32376a92c1a6df81527"}
+{"entity_id": "entity:press:101bc88ad3114545b41175a2", "event_id": "event:press:318492d622b22cf86e1ee668", "evidence_id": "evidence:press:a19b64acdd5ff86df1d7c062"}
 {"entity_id": "entity:press:558ad9ad37cf8b1426679347", "event_id": "event:press:318492d622b22cf86e1ee668", "evidence_id": "evidence:press:a19b64acdd5ff86df1d7c062"}
 {"entity_id": "entity:press:b15fe0d175f240f66b42bf7e", "event_id": "event:press:318492d622b22cf86e1ee668", "evidence_id": "evidence:press:a19b64acdd5ff86df1d7c062"}
 {"entity_id": "entity:press:c43f2f6b367f204ab9b70592", "event_id": "event:press:318492d622b22cf86e1ee668", "evidence_id": "evidence:press:a19b64acdd5ff86df1d7c062"}
@@ -1354,6 +1357,7 @@
 {"entity_id": "entity:press:fa16812d0e445b8185c58452", "event_id": "event:press:470a75b26525858cbc09047e", "evidence_id": "evidence:press:50d7303d9505846b4ea87205"}
 {"entity_id": "ENT-RUT-65247296-6", "event_id": "event:press:4949238ba90e116955f4ac6e", "evidence_id": "evidence:press:1252b3c786fe6d7b6a5984e8"}
 {"entity_id": "entity:press:06f4fbbf0360374811893298", "event_id": "event:press:4949238ba90e116955f4ac6e", "evidence_id": "evidence:press:1252b3c786fe6d7b6a5984e8"}
+{"entity_id": "entity:press:101bc88ad3114545b41175a2", "event_id": "event:press:4949238ba90e116955f4ac6e", "evidence_id": "evidence:press:1252b3c786fe6d7b6a5984e8"}
 {"entity_id": "entity:press:16555071d6bd986c50c3612f", "event_id": "event:press:4949238ba90e116955f4ac6e", "evidence_id": "evidence:press:1252b3c786fe6d7b6a5984e8"}
 {"entity_id": "entity:press:183f7585d1aafe9e2d6d0d6a", "event_id": "event:press:4949238ba90e116955f4ac6e", "evidence_id": "evidence:press:1252b3c786fe6d7b6a5984e8"}
 {"entity_id": "entity:press:201a0e828619da610b22552c", "event_id": "event:press:4949238ba90e116955f4ac6e", "evidence_id": "evidence:press:1252b3c786fe6d7b6a5984e8"}
@@ -2419,6 +2423,7 @@
 {"entity_id": "entity:press:ee4074078316c5b15fc734b1", "event_id": "event:press:94969b2819a18254c0f728f1", "evidence_id": "evidence:press:2d482ac44e1cf8cf870c98a0"}
 {"entity_id": "entity:press:f6b6407632158ebdc802ed89", "event_id": "event:press:94969b2819a18254c0f728f1", "evidence_id": "evidence:press:2d482ac44e1cf8cf870c98a0"}
 {"entity_id": "entity:press:0225e8fa8e22f8271c622a6e", "event_id": "event:press:95296613c4801639fc113b2b", "evidence_id": "evidence:press:d4db5b6d8aa4b9ed48e937d2"}
+{"entity_id": "entity:press:101bc88ad3114545b41175a2", "event_id": "event:press:95296613c4801639fc113b2b", "evidence_id": "evidence:press:d4db5b6d8aa4b9ed48e937d2"}
 {"entity_id": "entity:press:2ebe757ca936608eca6ec8c8", "event_id": "event:press:95296613c4801639fc113b2b", "evidence_id": "evidence:press:d4db5b6d8aa4b9ed48e937d2"}
 {"entity_id": "entity:press:5c96f0edcbf2b5797f7d27e6", "event_id": "event:press:95296613c4801639fc113b2b", "evidence_id": "evidence:press:d4db5b6d8aa4b9ed48e937d2"}
 {"entity_id": "entity:press:7c44e756736e943bb704bb4b", "event_id": "event:press:95296613c4801639fc113b2b", "evidence_id": "evidence:press:d4db5b6d8aa4b9ed48e937d2"}
@@ -2605,6 +2610,7 @@
 {"entity_id": "entity:press:e6e4d78eb697366d2922feb7", "event_id": "event:press:9f56a38581c21336ac183e5d", "evidence_id": "evidence:press:97428e2e3977468d8286f5ed"}
 {"entity_id": "entity:press:f9ca64a538a93317292929d7", "event_id": "event:press:9f56a38581c21336ac183e5d", "evidence_id": "evidence:press:97428e2e3977468d8286f5ed"}
 {"entity_id": "entity:press:0fae98cf259937e2e5618a61", "event_id": "event:press:9fc0756b77e15f86e06ea4c3", "evidence_id": "evidence:press:64518b07a6cafee39f754001"}
+{"entity_id": "entity:press:101bc88ad3114545b41175a2", "event_id": "event:press:9fc0756b77e15f86e06ea4c3", "evidence_id": "evidence:press:64518b07a6cafee39f754001"}
 {"entity_id": "entity:press:3ff2ef54b08b159b3587ff5e", "event_id": "event:press:9fc0756b77e15f86e06ea4c3", "evidence_id": "evidence:press:64518b07a6cafee39f754001"}
 {"entity_id": "entity:press:49faaade493be8b6b6164ee6", "event_id": "event:press:9fc0756b77e15f86e06ea4c3", "evidence_id": "evidence:press:64518b07a6cafee39f754001"}
 {"entity_id": "entity:press:4da4cb86879a28926adc7f3d", "event_id": "event:press:9fc0756b77e15f86e06ea4c3", "evidence_id": "evidence:press:64518b07a6cafee39f754001"}
@@ -2650,7 +2656,6 @@
 {"entity_id": "entity:press:e943194bed71a482a0402451", "event_id": "event:press:a3641a17c7a7a6a8039eb2e6", "evidence_id": "evidence:press:ae9129f897fee741c92435c0"}
 {"entity_id": "entity:press:ec4cc7e5b3e7ead5651564f1", "event_id": "event:press:a3641a17c7a7a6a8039eb2e6", "evidence_id": "evidence:press:ae9129f897fee741c92435c0"}
 {"entity_id": "entity:press:f885c143d7d9e71bda418e6f", "event_id": "event:press:a3641a17c7a7a6a8039eb2e6", "evidence_id": "evidence:press:ae9129f897fee741c92435c0"}
-{"entity_id": "ENT-RUT-61973100-K", "event_id": "event:press:a3843849a0937ddc19ed031b", "evidence_id": "evidence:press:7536a7b3dc35cbc6ef2387ca"}
 {"entity_id": "entity:press:07863e7a6a2154ba864a71b0", "event_id": "event:press:a3843849a0937ddc19ed031b", "evidence_id": "evidence:press:7536a7b3dc35cbc6ef2387ca"}
 {"entity_id": "entity:press:0b3057e1cb89a4d9b1f903a1", "event_id": "event:press:a3843849a0937ddc19ed031b", "evidence_id": "evidence:press:7536a7b3dc35cbc6ef2387ca"}
 {"entity_id": "entity:press:102e300a901c6c74c941dfa8", "event_id": "event:press:a3843849a0937ddc19ed031b", "evidence_id": "evidence:press:7536a7b3dc35cbc6ef2387ca"}
@@ -2714,10 +2719,10 @@
 {"entity_id": "entity:press:c557de15754da50ede65e4a8", "event_id": "event:press:a694463c0111bb2c8ab851c9", "evidence_id": "evidence:press:e9075e6172cbac86a84a74b2"}
 {"entity_id": "entity:press:e6e4d78eb697366d2922feb7", "event_id": "event:press:a694463c0111bb2c8ab851c9", "evidence_id": "evidence:press:e9075e6172cbac86a84a74b2"}
 {"entity_id": "entity:press:f885c143d7d9e71bda418e6f", "event_id": "event:press:a694463c0111bb2c8ab851c9", "evidence_id": "evidence:press:e9075e6172cbac86a84a74b2"}
-{"entity_id": "ENT-RUT-61973100-K", "event_id": "event:press:a76ada741e3f0265d68cd3a8", "evidence_id": "evidence:press:b38e3b48b49361a23f863cbb"}
 {"entity_id": "ENT-RUT-70990700-K", "event_id": "event:press:a76ada741e3f0265d68cd3a8", "evidence_id": "evidence:press:b38e3b48b49361a23f863cbb"}
 {"entity_id": "ENT-RUT-71644300-0", "event_id": "event:press:a76ada741e3f0265d68cd3a8", "evidence_id": "evidence:press:b38e3b48b49361a23f863cbb"}
 {"entity_id": "entity:press:110599ccb008c6746985524b", "event_id": "event:press:a76ada741e3f0265d68cd3a8", "evidence_id": "evidence:press:b38e3b48b49361a23f863cbb"}
+{"entity_id": "entity:press:1494bc2ddefc4ff4b691ef22", "event_id": "event:press:a76ada741e3f0265d68cd3a8", "evidence_id": "evidence:press:b38e3b48b49361a23f863cbb"}
 {"entity_id": "entity:press:1c71d143dd63ce7dc54df96c", "event_id": "event:press:a76ada741e3f0265d68cd3a8", "evidence_id": "evidence:press:b38e3b48b49361a23f863cbb"}
 {"entity_id": "entity:press:1cf2338cde37bff469deb5c3", "event_id": "event:press:a76ada741e3f0265d68cd3a8", "evidence_id": "evidence:press:b38e3b48b49361a23f863cbb"}
 {"entity_id": "entity:press:201f8a595566e363c7855a0d", "event_id": "event:press:a76ada741e3f0265d68cd3a8", "evidence_id": "evidence:press:b38e3b48b49361a23f863cbb"}
@@ -2958,6 +2963,7 @@
 {"entity_id": "entity:press:0456da9284bed75c02dd2cbc", "event_id": "event:press:b55cb269f243a9bb7415a842", "evidence_id": "evidence:press:fcb0721f44a98a11046258de"}
 {"entity_id": "entity:press:06edbe8710e6237db7d3ac5e", "event_id": "event:press:b55cb269f243a9bb7415a842", "evidence_id": "evidence:press:fcb0721f44a98a11046258de"}
 {"entity_id": "entity:press:0feb16f091300c90143b75ab", "event_id": "event:press:b55cb269f243a9bb7415a842", "evidence_id": "evidence:press:fcb0721f44a98a11046258de"}
+{"entity_id": "entity:press:101bc88ad3114545b41175a2", "event_id": "event:press:b55cb269f243a9bb7415a842", "evidence_id": "evidence:press:fcb0721f44a98a11046258de"}
 {"entity_id": "entity:press:135dd16be3e5e93abb1d4c7a", "event_id": "event:press:b55cb269f243a9bb7415a842", "evidence_id": "evidence:press:fcb0721f44a98a11046258de"}
 {"entity_id": "entity:press:1461f1b66f252d43b7898a7a", "event_id": "event:press:b55cb269f243a9bb7415a842", "evidence_id": "evidence:press:fcb0721f44a98a11046258de"}
 {"entity_id": "entity:press:17de6f5af2e618fe8dc8d25e", "event_id": "event:press:b55cb269f243a9bb7415a842", "evidence_id": "evidence:press:fcb0721f44a98a11046258de"}
@@ -3155,6 +3161,8 @@
 {"entity_id": "entity:press:ef09238942a6749fb34df085", "event_id": "event:press:bc7bf5f3a8f7f12948c854b0", "evidence_id": "evidence:press:0f0046090d798b1bcff7f7f6"}
 {"entity_id": "entity:press:f07576eae101ebd83565ed94", "event_id": "event:press:bc7bf5f3a8f7f12948c854b0", "evidence_id": "evidence:press:0f0046090d798b1bcff7f7f6"}
 {"entity_id": "entity:press:f6b69b1c3b5f438f7ebbd98d", "event_id": "event:press:bc7bf5f3a8f7f12948c854b0", "evidence_id": "evidence:press:0f0046090d798b1bcff7f7f6"}
+{"entity_id": "entity:press:933b85010ac85e254156f788", "event_id": "event:press:bcfee6d27138ca6581a00993", "evidence_id": "evidence:press:900cd90bc27655776f42bb57"}
+{"entity_id": "entity:press:bd96339a19c5abe7e3ed05d1", "event_id": "event:press:bcfee6d27138ca6581a00993", "evidence_id": "evidence:press:900cd90bc27655776f42bb57"}
 {"entity_id": "ENT-RUT-70073800-0", "event_id": "event:press:bd31fb0fe05b1d72f3a8f597", "evidence_id": "evidence:press:f266977604432cf8da11fa94"}
 {"entity_id": "entity:press:15cb51d14ba1de7e8809ef88", "event_id": "event:press:bd31fb0fe05b1d72f3a8f597", "evidence_id": "evidence:press:f266977604432cf8da11fa94"}
 {"entity_id": "entity:press:43c9e20bc19410fd21e75282", "event_id": "event:press:bd31fb0fe05b1d72f3a8f597", "evidence_id": "evidence:press:f266977604432cf8da11fa94"}
@@ -3202,6 +3210,7 @@
 {"entity_id": "entity:press:ac56df8453593e54959535aa", "event_id": "event:press:bdc2ef084a1f2574d76a3ddb", "evidence_id": "evidence:press:1926a7f0b6fde31b985ebfea"}
 {"entity_id": "entity:press:b8ca0b7fc5f0eff3a89c8a9e", "event_id": "event:press:bdc2ef084a1f2574d76a3ddb", "evidence_id": "evidence:press:1926a7f0b6fde31b985ebfea"}
 {"entity_id": "entity:press:bcaefc781e99fdabf5f9bbcd", "event_id": "event:press:bdc2ef084a1f2574d76a3ddb", "evidence_id": "evidence:press:1926a7f0b6fde31b985ebfea"}
+{"entity_id": "entity:press:c2c020abd9f42155b6561149", "event_id": "event:press:bdc2ef084a1f2574d76a3ddb", "evidence_id": "evidence:press:1926a7f0b6fde31b985ebfea"}
 {"entity_id": "entity:press:c8184801ed7271c673584818", "event_id": "event:press:bdc2ef084a1f2574d76a3ddb", "evidence_id": "evidence:press:1926a7f0b6fde31b985ebfea"}
 {"entity_id": "entity:press:c8256c10e902d1ac05feaab2", "event_id": "event:press:bdc2ef084a1f2574d76a3ddb", "evidence_id": "evidence:press:1926a7f0b6fde31b985ebfea"}
 {"entity_id": "entity:press:cc2e099bd31e2989a7406235", "event_id": "event:press:bdc2ef084a1f2574d76a3ddb", "evidence_id": "evidence:press:1926a7f0b6fde31b985ebfea"}
@@ -3651,6 +3660,7 @@
 {"entity_id": "entity:press:ee35b6685103c4fef0bd99c5", "event_id": "event:press:d7963fa33b9a44d5b69d9972", "evidence_id": "evidence:press:d74ced785fc74367e02234dc"}
 {"entity_id": "entity:press:f885c143d7d9e71bda418e6f", "event_id": "event:press:d7963fa33b9a44d5b69d9972", "evidence_id": "evidence:press:d74ced785fc74367e02234dc"}
 {"entity_id": "entity:press:fe5a8673bd5e3d57b18f2d61", "event_id": "event:press:d7963fa33b9a44d5b69d9972", "evidence_id": "evidence:press:d74ced785fc74367e02234dc"}
+{"entity_id": "entity:press:101bc88ad3114545b41175a2", "event_id": "event:press:d7a6ceb516c6c89374aff544", "evidence_id": "evidence:press:a84c87c80173657689ef8701"}
 {"entity_id": "entity:press:17de6f5af2e618fe8dc8d25e", "event_id": "event:press:d7a6ceb516c6c89374aff544", "evidence_id": "evidence:press:a84c87c80173657689ef8701"}
 {"entity_id": "entity:press:34dbeae8960e8a460728303c", "event_id": "event:press:d7a6ceb516c6c89374aff544", "evidence_id": "evidence:press:a84c87c80173657689ef8701"}
 {"entity_id": "entity:press:4c53bf99e6e8c60fa4e337a8", "event_id": "event:press:d7a6ceb516c6c89374aff544", "evidence_id": "evidence:press:a84c87c80173657689ef8701"}
@@ -4288,6 +4298,7 @@
 {"entity_id": "entity:press:ec2d73044cf78346da9f471c", "event_id": "event:press:ff0175cb83786ef1558b24d2", "evidence_id": "evidence:press:b0ca956426b560b2697ba055"}
 {"entity_id": "entity:press:f0c25438c887fcd0d69af725", "event_id": "event:press:ff0175cb83786ef1558b24d2", "evidence_id": "evidence:press:b0ca956426b560b2697ba055"}
 {"entity_id": "entity:press:f8b07550dcdef99b4dd82370", "event_id": "event:press:ff0175cb83786ef1558b24d2", "evidence_id": "evidence:press:b0ca956426b560b2697ba055"}
+{"entity_id": "entity:press:101bc88ad3114545b41175a2", "event_id": "event:press:ff5c05e3a7ad4258db6fa6ca", "evidence_id": "evidence:press:42bb50419c1031740e950636"}
 {"entity_id": "entity:press:1055262e51509b80c6e91b9e", "event_id": "event:press:ff5c05e3a7ad4258db6fa6ca", "evidence_id": "evidence:press:42bb50419c1031740e950636"}
 {"entity_id": "entity:press:10d7acdc7e12b583fe3de2d7", "event_id": "event:press:ff5c05e3a7ad4258db6fa6ca", "evidence_id": "evidence:press:42bb50419c1031740e950636"}
 {"entity_id": "entity:press:324344c58d04463c91179656", "event_id": "event:press:ff5c05e3a7ad4258db6fa6ca", "evidence_id": "evidence:press:42bb50419c1031740e950636"}
