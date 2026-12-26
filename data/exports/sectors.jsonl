@@ -5,4 +5,3 @@
 {"label": "casinos", "producer_id": "radar_prensa", "sector_id": "sector:uaf:casinos", "taxonomy": "MONITOR_UAF"}
 {"label": "sector_publico", "producer_id": "radar_prensa", "sector_id": "sector:uaf:sector-publico", "taxonomy": "MONITOR_UAF"}
 {"label": "automotoras", "producer_id": "radar_prensa", "sector_id": "sector:uaf:automotoras", "taxonomy": "MONITOR_UAF"}
-{"label": "contadores", "producer_id": "radar_prensa", "sector_id": "sector:uaf:contadores", "taxonomy": "MONITOR_UAF"}
