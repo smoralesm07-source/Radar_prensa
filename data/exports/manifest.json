@@ -1,7 +1,7 @@
 {
   "producer_id": "radar_prensa",
   "version": "0.4.1",
-  "generated_at": "2026-12-26T10:12:58.895979Z",
+  "generated_at": "2026-12-26T17:42:49.796833Z",
   "input": "https://raw.githubusercontent.com/smoralesm07-source/Monitor/monitor-state/datos.json",
   "counts": {
     "documents": 240,
@@ -9,8 +9,8 @@
     "evidence": 240,
     "entities": 1815,
     "territories": 72,
-    "entity_mentions": 3670,
-    "event_entities": 3670,
+    "entity_mentions": 3667,
+    "event_entities": 3667,
     "event_territories": 458,
     "relationships": 114,
     "sectors": 7,
@@ -19,9 +19,9 @@
     "entity_activity": 1815,
     "phenomenon_windows": 26,
     "territorial_windows": 317,
-    "event_clusters": 117,
-    "signals": 464,
-    "longitudinal_signals": 122
+    "event_clusters": 116,
+    "signals": 462,
+    "longitudinal_signals": 120
   },
   "quality": {
     "geography_catalog": {
@@ -55,14 +55,14 @@
         "baseline_quality": "PARTIAL"
       },
       "entity_activity_profiles": 1815,
-      "recurrent_entities": 135,
+      "recurrent_entities": 134,
       "phenomenon_windows": 26,
       "territorial_windows": 317,
-      "event_clusters": 117,
-      "longitudinal_signal_count": 122,
+      "event_clusters": 116,
+      "longitudinal_signal_count": 120,
       "longitudinal_signal_types": {
-        "CROSS_SOURCE_EVENT_CLUSTER": 70,
-        "ENTITY_RECURRENCE": 35,
+        "CROSS_SOURCE_EVENT_CLUSTER": 69,
+        "ENTITY_RECURRENCE": 34,
         "TERRITORIAL_MOMENTUM": 17
       }
     },
