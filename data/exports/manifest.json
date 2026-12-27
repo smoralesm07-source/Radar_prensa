@@ -1,27 +1,27 @@
 {
   "producer_id": "radar_prensa",
   "version": "0.4.1",
-  "generated_at": "2026-12-26T21:58:22.989786Z",
+  "generated_at": "2026-12-27T05:55:38.753437Z",
   "input": "https://raw.githubusercontent.com/smoralesm07-source/Monitor/monitor-state/datos.json",
   "counts": {
     "documents": 240,
     "events": 240,
     "evidence": 240,
-    "entities": 1814,
+    "entities": 1816,
     "territories": 72,
-    "entity_mentions": 3666,
-    "event_entities": 3666,
+    "entity_mentions": 3671,
+    "event_entities": 3671,
     "event_territories": 458,
-    "relationships": 112,
+    "relationships": 114,
     "sectors": 7,
     "temporal_assertions": 105,
-    "identity_resolutions": 595,
-    "entity_activity": 1814,
+    "identity_resolutions": 597,
+    "entity_activity": 1816,
     "phenomenon_windows": 26,
     "territorial_windows": 317,
-    "event_clusters": 116,
-    "signals": 462,
-    "longitudinal_signals": 120
+    "event_clusters": 117,
+    "signals": 463,
+    "longitudinal_signals": 121
   },
   "quality": {
     "geography_catalog": {
@@ -54,14 +54,14 @@
         "baseline_observed_days": 21,
         "baseline_quality": "PARTIAL"
       },
-      "entity_activity_profiles": 1814,
+      "entity_activity_profiles": 1816,
       "recurrent_entities": 134,
       "phenomenon_windows": 26,
       "territorial_windows": 317,
-      "event_clusters": 116,
-      "longitudinal_signal_count": 120,
+      "event_clusters": 117,
+      "longitudinal_signal_count": 121,
       "longitudinal_signal_types": {
-        "CROSS_SOURCE_EVENT_CLUSTER": 69,
+        "CROSS_SOURCE_EVENT_CLUSTER": 70,
         "ENTITY_RECURRENCE": 34,
         "TERRITORIAL_MOMENTUM": 17
       }
@@ -73,10 +73,10 @@
       "reference_release_tag": "fusion-v1",
       "reference_asset_digest": "sha256:af79374bebe39e2fd68476ca2b3d9a15b9d39e59671744b95e685c664db01308",
       "global_entity_key_policy": "ENT-RUT-{RUT_CANONICO_CON_GUION}",
-      "attempted": 595,
+      "attempted": 597,
       "resolved": 26,
       "ambiguous": 7,
-      "no_match": 562,
+      "no_match": 564,
       "invalid_existing_rut_rejected": 0,
       "rut_exact_entities_after": 26,
       "guardrail": "IDENTITY_ENRICHMENT_REQUIRES_UNIQUE_OFFICIAL_NAME_MATCH_AND_VALID_RUT"
@@ -89,10 +89,10 @@
     "reference_release_tag": "fusion-v1",
     "reference_asset_digest": "sha256:af79374bebe39e2fd68476ca2b3d9a15b9d39e59671744b95e685c664db01308",
     "global_entity_key_policy": "ENT-RUT-{RUT_CANONICO_CON_GUION}",
-    "attempted": 595,
+    "attempted": 597,
     "resolved": 26,
     "ambiguous": 7,
-    "no_match": 562,
+    "no_match": 564,
     "invalid_existing_rut_rejected": 0,
     "rut_exact_entities_after": 26,
     "guardrail": "IDENTITY_ENRICHMENT_REQUIRES_UNIQUE_OFFICIAL_NAME_MATCH_AND_VALID_RUT"
