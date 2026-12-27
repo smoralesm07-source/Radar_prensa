@@ -1,27 +1,27 @@
 {
   "producer_id": "radar_prensa",
   "version": "0.4.1",
-  "generated_at": "2026-12-27T13:30:28.978439Z",
+  "generated_at": "2026-12-27T19:51:03.198751Z",
   "input": "https://raw.githubusercontent.com/smoralesm07-source/Monitor/monitor-state/datos.json",
   "counts": {
-    "documents": 214,
-    "events": 214,
-    "evidence": 214,
-    "entities": 1716,
+    "documents": 215,
+    "events": 215,
+    "evidence": 215,
+    "entities": 1718,
     "territories": 72,
-    "entity_mentions": 3384,
-    "event_entities": 3384,
-    "event_territories": 397,
+    "entity_mentions": 3390,
+    "event_entities": 3390,
+    "event_territories": 399,
     "relationships": 112,
     "sectors": 7,
     "temporal_assertions": 88,
     "identity_resolutions": 571,
-    "entity_activity": 1716,
+    "entity_activity": 1718,
     "phenomenon_windows": 27,
-    "territorial_windows": 302,
-    "event_clusters": 105,
-    "signals": 416,
-    "longitudinal_signals": 99
+    "territorial_windows": 306,
+    "event_clusters": 104,
+    "signals": 417,
+    "longitudinal_signals": 98
   },
   "quality": {
     "geography_catalog": {
@@ -29,15 +29,15 @@
       "provinces": 56,
       "communes": 346
     },
-    "events_with_territory": 134,
-    "territorial_coverage_pct": 62.62,
+    "events_with_territory": 135,
+    "territorial_coverage_pct": 62.79,
     "events_with_occurrence_time": 88,
-    "occurrence_time_coverage_pct": 41.12,
+    "occurrence_time_coverage_pct": 40.93,
     "temporal_precision": {
       "EXACT": 13,
       "INFERRED_DAY": 13,
       "MONTH": 27,
-      "UNKNOWN": 126,
+      "UNKNOWN": 127,
       "YEAR": 24,
       "YEAR_RANGE": 11
     },
@@ -54,14 +54,14 @@
         "baseline_observed_days": 23,
         "baseline_quality": "PARTIAL"
       },
-      "entity_activity_profiles": 1716,
+      "entity_activity_profiles": 1718,
       "recurrent_entities": 126,
       "phenomenon_windows": 27,
-      "territorial_windows": 302,
-      "event_clusters": 105,
-      "longitudinal_signal_count": 99,
+      "territorial_windows": 306,
+      "event_clusters": 104,
+      "longitudinal_signal_count": 98,
       "longitudinal_signal_types": {
-        "CROSS_SOURCE_EVENT_CLUSTER": 60,
+        "CROSS_SOURCE_EVENT_CLUSTER": 59,
         "ENTITY_RECURRENCE": 31,
         "TERRITORIAL_MOMENTUM": 8
       }
