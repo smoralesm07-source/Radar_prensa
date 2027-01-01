@@ -1,7 +1,7 @@
 {
   "producer_id": "radar_prensa",
   "version": "0.4.1",
-  "generated_at": "2027-01-01T17:32:29.660958Z",
+  "generated_at": "2027-01-01T23:48:30.780934Z",
   "input": "https://raw.githubusercontent.com/smoralesm07-source/Monitor/monitor-state/datos.json",
   "counts": {
     "documents": 196,
@@ -12,7 +12,7 @@
     "entity_mentions": 3077,
     "event_entities": 3077,
     "event_territories": 367,
-    "relationships": 96,
+    "relationships": 94,
     "sectors": 6,
     "temporal_assertions": 78,
     "identity_resolutions": 540,
